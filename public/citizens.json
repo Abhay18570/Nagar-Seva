@@ -1,0 +1,25 @@
+{
+  "citizens": [
+    {
+      "fullname": "Rahul Sharma",
+      "gender": "Male",
+      "email": "rahul@gmail.com",
+      "password": "rahul123",
+      "registeredAt": "2024-02-11T10:30:00Z"
+    },
+    {
+      "fullname": "Priya Singh",
+      "gender": "Female",
+      "email": "priya@gmail.com",
+      "password": "priya123",
+      "registeredAt": "2024-02-21T14:45:00Z"
+    },
+    {
+      "fullname": "Amit Patel",
+      "gender": "Male",
+      "email": "amit@gmail.com",
+      "password": "amit123",
+      "registeredAt": "2024-03-03T09:15:00Z"
+    }
+  ]
+}

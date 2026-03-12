@@ -1,0 +1,23 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependencies
+node_modules
+package-lock.json
+
+# Production
+dist
+dist-ssr
+*.local
+
+# Editor
+.vscode
+.idea
+.DS_Store
+*.swp
+
+# Environment
+.env
+.env.local

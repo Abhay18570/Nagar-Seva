@@ -1,0 +1,16 @@
+{
+  "contractors": [
+    {
+      "id": "ctr-1",
+      "name": "Ramesh Patil",
+      "specialization": "Road Repair",
+      "email": "ramesh@gmail.com",
+      "mobile": "919876543210",
+      "address": "Thane, Maharashtra",
+      "city": "Thane",
+      "state": "Maharashtra",
+      "availability": "Available",
+      "notes": "Handles urgent pothole and road repair work"
+    }
+  ]
+}
